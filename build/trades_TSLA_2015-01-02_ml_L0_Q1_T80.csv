@@ -1,2 +1,0 @@
-trade_id,timestamp_us,confidence,latency_updates,shares_filled,execution_price,mid_price,slippage_bps,levels_consumed,fully_filled,position_before,position_after,cash_before,cash_after,total_pnl,trade_cost,p_down,p_neutral,p_up,score,alpha_score,alpha_return,scheduler,slice_id
-1,34472037952,0.8245,0,1,222.78,222.50,12.58,1,1,0,1,1000000.00,999777.22,-0.28,222.78,0.330000,0.330000,0.340000,0.8245,0.8245,0.000000,ML,0
