@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblob.a CMakeFiles/lob.dir/src/DeepLOBStreamer.cpp.o CMakeFiles/lob.dir/src/LOBDay.cpp.o CMakeFiles/lob.dir/src/main.cpp.o
+/usr/bin/ranlib liblob.a
